@@ -6,8 +6,7 @@
 
 ## 下载
 
-<!-- 发布时把下行换成 [下载 Android 安装包](https://github.com/OWNER/REPO/releases/latest/download/kacha-camera.apk)，并填入实际仓库地址。 -->
-**Android 安装包待发布**
+[下载 Android 安装包（APK）](https://github.com/Horizony14/z_camera_lab/releases/download/0.1.0%2B1/app-release.apk)
 
 下载 APK 后，在 Android 手机上打开文件并按系统提示安装。
 
